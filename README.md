@@ -39,8 +39,8 @@ The system consists of two main services that communicate asynchronously through
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/jonatasreis/product-processing-system.git](https://github.com/jonatasreis/product-processing-system.git)
-    cd product-processing-system
+    git clone [https://github.com/JonatasRodriguesReis/portfolio-java-spring-rabbitmq.git](https://github.com/JonatasRodriguesReis/portfolio-java-spring-rabbitmq.git)
+    cd portfolio-java-spring-rabbitmq
     ```
 
 2.  **Start the entire stack:**
@@ -50,7 +50,7 @@ The system consists of two main services that communicate asynchronously through
 
 3.  **Access the Services:**
     * **Producer API**: `http://localhost:8080`
-    * **RabbitMQ Management**: `http://localhost:15672` (User: `guest` | Pass: `guest`)
+    * **RabbitMQ Management**: `http://localhost:15672` (User: `admin` | Pass: `admin`)
     * **pgAdmin**: `http://localhost:15432` (User: `admin@admin.com` | Pass: `admin`)
 
 ### Database Connection (pgAdmin)
@@ -69,4 +69,4 @@ To view the persisted data in pgAdmin:
 - [ ] Add **Spring Actuator** and **Prometheus** for real-time monitoring.
 
 ---
-Developed by [Jonatas Reis](https://linkedin.com/in/your-profile)
+Developed by [Jonatas Reis](https://www.linkedin.com/in/jonatas-reis-a500b3199/)
